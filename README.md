@@ -1,6 +1,11 @@
 # Ali Hadi
 
-I build software prototypes and games, with an interest in accessibility and clear feedback for players.
+I build defensive-security tools and software prototypes. My interests include network fundamentals, incident response, and accessible software.
+
+## Learning focus
+
+- **Networking:** TCP/IP, switching, and routing through [Cisco Networking Academy](https://www.netacad.com/).
+- **Defensive security:** hands-on lab practice and incident triage through [TryHackMe](https://tryhackme.com/).
 
 ## Featured project: Dark Sea
 
