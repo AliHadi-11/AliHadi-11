@@ -11,3 +11,7 @@ I build software prototypes and games, with an interest in accessibility and cle
 - [Help by playtesting or reporting an issue](https://github.com/AliHadi-11/DarkSea-Prototype/issues)
 
 **Tools in this project:** Unity · C# · WebGL · Unity UI Toolkit
+
+## Defensive security project: Incident First Hour
+
+[Incident First Hour](https://github.com/AliHadi-11/incident-first-hour) is an offline browser tool for writing an incident handoff. It includes a fictional practice case, redaction hints, and a review step before exporting Markdown. The best place to get involved is the project's [starter issues](https://github.com/AliHadi-11/incident-first-hour/labels/good%20first%20issue).
